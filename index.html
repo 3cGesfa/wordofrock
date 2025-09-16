@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rock & Roll - O Som que Move</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Rock & Roll</h1>
+    <nav>
+      <ul>
+        <li><a href="#history">História</a></li>
+        <li><a href="#bands">Bandas</a></li>
+        <li><a href="#gallery">Galeria</a></li>
+        <li><a href="#contact">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="history">
+    <h2>História do Rock</h2>
+    <p>O rock surgiu no final dos anos 1940 e início dos anos 1950, através da fusão de diversos estilos como blues, country e rhythm and blues. Ao longo dos anos, evoluiu e gerou subgêneros como rock clássico, heavy metal, punk rock, rock alternativo etc.</p>
+  </section>
+
+  <section id="bands">
+    <h2>Bandas Famosas</h2>
+    <ul>
+      <li>The Beatles</li>
+      <li>Led Zeppelin</li>
+      <li>Queen</li>
+      <li>AC/DC</li>
+      <li>Nirvana</li>
+    </ul>
+  </section>
+
+  <section id="gallery">
+    <h2>Galeria</h2>
+    <div class="gallery-container">
+      <img src="https://via.placeholder.com/400x250?text=Rock+Band+1" alt="Banda de Rock 1">
+      <img src="https://via.placeholder.com/400x250?text=Rock+Band+2" alt="Banda de Rock 2">
+      <img src="https://via.placeholder.com/400x250?text=Rock+Band+3" alt="Banda de Rock 3">
+      <img src="https://via.placeholder.com/400x250?text=Rock+Band+4" alt="Banda de Rock 4">
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contato</h2>
+    <form id="contact-form">
+      <label for="name">Nome:</label>
+      <input type="text" id="name" name="name" required>
+      <label for="email">E‑mail:</label>
+      <input type="email" id="email" name="email" required>
+      <label for="message">Mensagem:</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+    <div id="form-response"></div>
+  </section>
+
+  <footer>
+    <p>© 2025 Rock & Roll</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
